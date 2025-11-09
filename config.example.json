@@ -1,0 +1,25 @@
+{
+  "people": [
+    "Alice",
+    "Bob",
+    "Charlie",
+    "David",
+    "Eve",
+    "Frank",
+    "Guillaume",
+    "Hubert"
+  ],
+  "avaibility": {
+    "Alice": ["Mar", "Mer", "Jeu"],
+    "Bob": ["Lun", "Mer", "Jeu"],
+    "Charlie": ["Lun", "Mar", "Mer", "Jeu"],
+    "David": ["Lun", "Mar", "Mer"],
+    "Eve": ["Lun", "Mar", "Mer", "Jeu"],
+    "Frank": ["Lun", "Mar", "Jeu"],
+    "Guillaume": ["Lun", "Mar", "Mer", "Jeu"],
+    "Hubert": ["Lun", "Mar", "Mer"]
+  },
+  "days": ["Lun", "Mar", "Mer", "Jeu"],
+  "weeks": 14,
+  "diversification": 10
+}
